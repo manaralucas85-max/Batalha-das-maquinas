@@ -1,0 +1,6 @@
+{
+  "name": "Batalha das Máquinas Automáticas — IncrívelMente Studio",
+  "description": "Estúdio de produção automática de vídeos infantis 16:9 em MP4 para YouTube Kids: duas máquinas de venda automática competem para vender todos os seus produtos com notas aleatórias e valor exato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
